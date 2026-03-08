@@ -1,0 +1,35 @@
+.formulario {
+    background: red;
+    /* Padding uno por uno
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px; */
+
+    /* Padding general */
+    padding: 30px;
+
+    /* Padding en una sola línea (arriba, derecha, abajo, izquierda) (sentido de agujas de un reloj)
+    padding: 10px 0 40px 20px; */
+
+    /* Padding bottom-top y right-left
+    padding: 10px 50px; */
+}
+
+.formulario_input {
+    padding: 9px 12px;
+    width: 90%;
+    background: black;
+    color: red;
+    margin: 10px;
+}
+
+.formulario_submit {
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: red;
+    color: white;
+    width: 50%;
+}
+
+/* Considerar que las distancias entre margin se debe asumir el margin collapse */

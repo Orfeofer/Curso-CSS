@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+}
+
+.box {
+    width: 280px;
+    background: #e2e2e2;
+    margin: auto;
+    margin-top: 30px;
+    box-shadow: 0 0 40px 0 #0007;
+    padding: 20px;
+    padding-top: 10px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    color: #444;
+    text-align: center;
+}
+
+h2 {
+    text-shadow: 0 0 12px #f82;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+p {
+    list-style: none;
+    text-align: justify;
+    line-height: 1.4;
+    font-size: 14px;
+    text-shadow: 0 0 5px #f82;
+}
+
+/* Esto es para imágenes generales
+img {
+    width: 160px;
+    border-radius: 100%;
+    box-shadow: 0 0 40px 0 #0007;
+}*/
+
+/* Esto es para imágenes generales con canal alfa (png) */
+img {
+    width: 160px;
+    filter: drop-shadow(0 0 5px #f82);
+}

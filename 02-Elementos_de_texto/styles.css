@@ -1,0 +1,25 @@
+p {
+    color: red;
+    font-family: 'Lucida sans', sans-serif, tahoma, 'Tahoma';
+    font-size: 16px;
+    font-weight: bold;
+    font-style: italic;
+    text-align: justify;
+    text-decoration: none;
+    line-height: 2; /*Espaciado en el párrafo de la altura*/
+    letter-spacing: 1px;
+    text-transform: capitalize;
+}
+
+span {
+    text-decoration: overline underline line-through;
+    color: brown;
+}
+
+h1 {
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+}

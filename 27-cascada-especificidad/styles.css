@@ -1,0 +1,27 @@
+.titulo {
+    color: red;
+}
+
+#titulo {
+    color: blue;
+}
+
+h1 {
+    color: yellow !important;
+}
+
+body .titulo {
+    color: aqua !important;
+}
+
+#titulo[class="titulo"] {
+    color: #7f2 !important;
+}
+
+.titulo {
+    color: fuchsia !important;
+}
+
+h1 {
+    color: green;
+}

@@ -1,0 +1,34 @@
+body {
+    background-color: #48e;
+    font-family: sans-serif;
+    color: #fff;
+}
+
+.box {
+    width: 100%;
+    height: 100px;
+    margin: auto;
+    background-image: url("https://yt3.googleusercontent.com/BaWrdCez09FC6hT6ItEnPBPy9iU-q3ko5kuaGXPaPlI0EuZtqnklw9dd6H2cWVbAy7NlILOXaW0=s900-c-k-c0x00ffffff-no-rj");
+    background-color: #f3e;
+    /* background-size: 100%; Hace que el tamaño del fondo sea el 100% del width (300px) */
+    /* background-size: contain; */
+    background-size: cover;
+    /* background-position: center; */
+    background-position: top;
+    background-attachment: fixed;
+
+    /* Lo anterior se puede hacer de manera resumida
+    background: url("https://yt3.googleusercontent.com/BaWrdCez09FC6hT6ItEnPBPy9iU-q3ko5kuaGXPaPlI0EuZtqnklw9dd6H2cWVbAy7NlILOXaW0=s900-c-k-c0x00ffffff-no-rj") top / cover fixed #6fa
+    */
+}
+
+.opaco {
+    height: 100%;
+    width: 100%;
+    background-color: #000a;
+}
+
+h2 {
+    padding: 20px;
+    text-align: center;
+}

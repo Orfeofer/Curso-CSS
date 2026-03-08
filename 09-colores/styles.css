@@ -1,0 +1,40 @@
+.box {
+    width: 100px;
+    height: 100px;
+    background: #afd;
+    margin: 20px;
+}
+
+/* 
+.box {
+    width: 100px;
+    height: 100px;
+    background: rgb(138, 150, 131);
+    margin: 20px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background: rgba(138, 150, 131, 0.2);
+    margin: 20px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background: #00ff00; (0 rojo, todo verde y 0 azul)
+    margin: 20px;
+}
+
+RGB (256*256*256)
+RGBA (Alpha da opacidad)
+El canal alpha tiene valores entre 0 (transparente) y 1 (opaco) como 0.2,0.4, 1, etc. También se puede colocar entre porcentajes (entre 0 y 100%)
+En hexadecimal se coloca los valores no en RGB si no en numeración hexadecimal
+#00ff00; (0 rojo, todo verde y 0 azul)
+#0000ff; (0 rojo, 0 verde y todo azul)
+#0000aa; (0 rojo, 0 verde y un azul un poco más claro)
+#004077; (0 rojo, un poco de verde y un poco de azul)
+#00a; abreviado
+#00a6; abreviado y se le agrega opacidad
+*/

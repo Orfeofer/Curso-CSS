@@ -1,0 +1,47 @@
+body {
+    font-size: 40px;
+    margin: 0;
+}
+
+div {
+    background: #ededed;
+    padding: 20px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+    font-size: 20px;
+    width: 80vw;
+    height: 80vh;
+    box-sizing: border-box;
+    margin: auto;
+    margin-top: 10vh;
+}
+
+h1 {
+    margin: 0;
+    font-size: 23px
+}
+
+span {
+    color: #999;
+    font-size: 16px;
+    font-weight: 100;
+    font-size: 1em;
+}
+
+p {
+    color: #555;
+    font-size: 1em;
+}
+
+/* 
+1em es la unidad de medida del font-size del contenedor padre
+1rem es lo mismo que el 1em solo que en lugar de buscar al elemento padre busca al elemento raíz
+
+<body>
+    <div>
+        <h1></h1>
+        <p>Lorem ipsum</p> <-- 1em
+    </div>
+</body>
+En el ejemplo el 1em se aplica a su contenedor que es div pero si este no tiene font-size, entonces busca a su etiqueta padre de esta (abuelo), en este caso body. Si ninguno de sus ancestros tiene font-size, entonces le coloca el font-size por defecto del navegador.
+*/

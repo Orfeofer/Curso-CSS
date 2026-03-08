@@ -1,0 +1,54 @@
+img[src="dalto.jpg"] {
+    width: 100%;
+}
+
+/* Le da estilos a los li que están adentros de un ul */
+ul li {
+    color: blue;
+}
+
+/* Le da estilos a los strong hijos directos de ul */
+li > em {
+    color: red;
+}
+
+/* Le da estilos a los próximos elementos o hermanos (selector de hermano adyacente) */
+h1 + p {
+    color: blue;
+}
+
+/* Selector de hermanos generales (Selecciona a todos los p que vengan después o tengan de hermano a un h1) */
+h1 ~ p {
+    color: green;
+}
+
+h1 + p + p {
+    color: yellow;
+}
+
+h1 + p + p + ul {
+    background-color: #4c4;
+}
+
+/* Selectores descendientes */
+ul li {
+    color: #666;
+}
+
+/* Selectores ambas etiquetas */
+h1, p {
+    color: brown;
+}
+
+/*
+Selecciona a las imágenes con la terminación jpg y le aplica el estilo
+img[src$="jpg"] {
+    width: 100%;
+}
+
+Selecciona a las imágenes que arranquen con dalto y le aplica el estilo
+img[src^="dalto"] {
+    width: 100%;
+}
+
+*/
